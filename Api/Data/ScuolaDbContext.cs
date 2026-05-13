@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using Api.Models;
+using DatiCondivisi.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace Api.Data;

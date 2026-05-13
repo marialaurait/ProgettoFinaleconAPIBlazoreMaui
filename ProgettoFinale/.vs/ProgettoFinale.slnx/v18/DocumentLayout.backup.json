@@ -1,10 +1,15 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\",
+  "WorkspaceRootPath": "C:\\VisualStudio\\ProgettoFinaleTotale\\ProgettoFinale\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{95F6C67B-517B-F285-8BEA-E64853471F7B}|ProgettoFinale.csproj|c:\\sviluppovisual\\aspnet\\progettofinale\\models\\clienti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{95F6C67B-517B-F285-8BEA-E64853471F7B}|ProgettoFinale.csproj|solutionrelative:models\\clienti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3B825327-BE3C-E3E9-9DBC-4E1DA6DB1907}|..\\Api\\Api.csproj|c:\\visualstudio\\progettofinaletotale\\api\\data\\scuoladbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B825327-BE3C-E3E9-9DBC-4E1DA6DB1907}|..\\Api\\Api.csproj|c:\\visualstudio\\progettofinaletotale\\api\\controllers\\aulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B825327-BE3C-E3E9-9DBC-4E1DA6DB1907}|..\\Api\\Api.csproj|c:\\visualstudio\\progettofinaletotale\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,27 +19,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScuolaDbContext.cs",
+              "DocumentMoniker": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Data\\ScuolaDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Api\\Data\\ScuolaDbContext.cs",
+              "ToolTip": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Data\\ScuolaDbContext.cs",
+              "RelativeToolTip": "..\\Api\\Data\\ScuolaDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA0wCAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:50:05.474Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Clienti.cs",
-              "DocumentMoniker": "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\Models\\Clienti.cs",
-              "RelativeDocumentMoniker": "Models\\Clienti.cs",
-              "ToolTip": "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\Models\\Clienti.cs",
-              "RelativeToolTip": "Models\\Clienti.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "AuleController.cs",
+              "DocumentMoniker": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Controllers\\AuleController.cs",
+              "RelativeDocumentMoniker": "..\\Api\\Controllers\\AuleController.cs",
+              "ToolTip": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Controllers\\AuleController.cs",
+              "RelativeToolTip": "..\\Api\\Controllers\\AuleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T10:11:58.281Z",
+              "WhenOpened": "2026-05-13T08:49:26.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Api\\Program.cs",
+              "ToolTip": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Program.cs",
+              "RelativeToolTip": "..\\Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:13:23.367Z",
               "EditorCaption": ""
             }
           ]

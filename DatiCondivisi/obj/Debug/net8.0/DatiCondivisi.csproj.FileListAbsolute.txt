@@ -1,0 +1,12 @@
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\bin\Debug\net8.0\DatiCondivisi.deps.json
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\bin\Debug\net8.0\DatiCondivisi.dll
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\bin\Debug\net8.0\DatiCondivisi.pdb
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.GeneratedMSBuildEditorConfig.editorconfig
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.AssemblyInfoInputs.cache
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.AssemblyInfo.cs
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.csproj.CoreCompileInputs.cache
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.sourcelink.json
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.dll
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\refint\DatiCondivisi.dll
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\DatiCondivisi.pdb
+C:\VisualStudio\ProgettoFinaleTotale\DatiCondivisi\obj\Debug\net8.0\ref\DatiCondivisi.dll

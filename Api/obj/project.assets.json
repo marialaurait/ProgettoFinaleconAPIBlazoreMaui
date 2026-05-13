@@ -1322,7 +1322,7 @@
           "Mono.TextTemplating": "2.2.1"
         },
         "compile": {
-          "lib/net8.0/Microsoft.EntityFrameworkCore.Design.dll": {
+          "lib/net8.0/_._": {
             "related": ".xml"
           }
         },
@@ -2686,6 +2686,16 @@
         },
         "runtime": {
           "lib/netcoreapp2.1/_._": {}
+        }
+      },
+      "DatiCondivisi/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/DatiCondivisi.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DatiCondivisi.dll": {}
         }
       }
     }
@@ -7771,10 +7781,17 @@
         "useSharedDesignerContext.txt",
         "version.txt"
       ]
+    },
+    "DatiCondivisi/1.0.0": {
+      "type": "project",
+      "path": "../DatiCondivisi/DatiCondivisi.csproj",
+      "msbuildProject": "../DatiCondivisi/DatiCondivisi.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "DatiCondivisi >= 1.0.0",
+      "Microsoft.EntityFrameworkCore.Design >= 8.0.26",
       "Microsoft.EntityFrameworkCore.SqlServer >= 8.0.26",
       "Microsoft.EntityFrameworkCore.Tools >= 8.0.26",
       "Microsoft.VisualStudio.Web.CodeGeneration.Design >= 8.0.23",
@@ -7788,11 +7805,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\SviluppoVisual\\AspNet\\Api\\Api.csproj",
+      "projectUniqueName": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Api.csproj",
       "projectName": "Api",
-      "projectPath": "C:\\SviluppoVisual\\AspNet\\Api\\Api.csproj",
+      "projectPath": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\Api.csproj",
       "packagesPath": "C:\\Users\\maria\\.nuget\\packages\\",
-      "outputPath": "C:\\SviluppoVisual\\AspNet\\Api\\obj\\",
+      "outputPath": "C:\\VisualStudio\\ProgettoFinaleTotale\\Api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -7814,7 +7831,11 @@
         "net8.0": {
           "framework": "net8.0",
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\VisualStudio\\ProgettoFinaleTotale\\DatiCondivisi\\DatiCondivisi.csproj": {
+              "projectPath": "C:\\VisualStudio\\ProgettoFinaleTotale\\DatiCondivisi\\DatiCondivisi.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -7834,6 +7855,12 @@
         "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
+          "Microsoft.EntityFrameworkCore.Design": {
+            "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[8.0.26, )"
+          },
           "Microsoft.EntityFrameworkCore.SqlServer": {
             "target": "Package",
             "version": "[8.0.26, )"

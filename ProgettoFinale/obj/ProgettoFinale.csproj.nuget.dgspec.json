@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\ProgettoFinale.csproj": {}
+    "C:\\VisualStudio\\ProgettoFinaleTotale\\ProgettoFinale\\ProgettoFinale.csproj": {}
   },
   "projects": {
-    "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\ProgettoFinale.csproj": {
+    "C:\\VisualStudio\\ProgettoFinaleTotale\\ProgettoFinale\\ProgettoFinale.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\ProgettoFinale.csproj",
+        "projectUniqueName": "C:\\VisualStudio\\ProgettoFinaleTotale\\ProgettoFinale\\ProgettoFinale.csproj",
         "projectName": "ProgettoFinale",
-        "projectPath": "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\ProgettoFinale.csproj",
+        "projectPath": "C:\\VisualStudio\\ProgettoFinaleTotale\\ProgettoFinale\\ProgettoFinale.csproj",
         "packagesPath": "C:\\Users\\maria\\.nuget\\packages\\",
-        "outputPath": "C:\\SviluppoVisual\\AspNet\\ProgettoFinale\\obj\\",
+        "outputPath": "C:\\VisualStudio\\ProgettoFinaleTotale\\ProgettoFinale\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
