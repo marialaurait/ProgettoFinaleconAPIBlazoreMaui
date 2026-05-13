@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 
 namespace Api.Models;
-
+ 
 public partial class Aule
 {
     public int AulaId { get; set; }
